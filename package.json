@@ -1,0 +1,12 @@
+{
+  "name": "the-weightlifting-corner",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter server dev",
+    "build": "pnpm --filter shared build && pnpm --filter athlete-app build && pnpm --filter admin-app build",
+    "seed": "pnpm --filter server seed"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}
