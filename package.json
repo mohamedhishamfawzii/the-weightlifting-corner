@@ -1,12 +1,19 @@
 {
   "name": "the-weightlifting-corner",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "pnpm --filter server dev",
-    "build": "pnpm --filter shared build && pnpm --filter athlete-app build && pnpm --filter admin-app build",
+    "build": "pnpm --filter athlete-app build && pnpm --filter admin-app build",
+    "start": "node --import tsx packages/server/src/index.ts",
     "seed": "pnpm --filter server seed"
   },
   "pnpm": {
     "onlyBuiltDependencies": ["esbuild"]
+  },
+  "dependencies": {
+    "tsx": "^4.19.0"
   }
 }

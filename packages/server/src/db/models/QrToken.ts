@@ -13,7 +13,7 @@ const qrTokenSchema = new Schema<QrTokenDoc>(
   {
     athleteId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
     sessionId: { type: Schema.Types.ObjectId, ref: 'GymSession', required: true },
-    token: { type: String, required: true, unique: true },
+    token: { type: String, required: true },
     expiresAt: { type: Date, required: true },
     used: { type: Boolean, default: false },
     usedAt: { type: Date },
